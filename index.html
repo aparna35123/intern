@@ -4,23 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Aparna S.'s Forest Green, Sage Green and Ivory Cream personal portfolio for a B.Tech Information Technology student at NGCE College.">
-    <meta name="theme-color" content="#2F5D50">
+    <meta name="theme-color" content="#123B2A">
     <title>Aparna S. | B.Tech IT Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body data-theme="forest-green-sage-green-ivory-cream">
+<body data-theme="botanical-green">
     <!-- Home header and primary navigation -->
     <header id="home">
-        <p>Forest Green, Sage Green &amp; Ivory Cream Portfolio</p>
-        <h1>Hello, I'm Aparna S.</h1>
-        <p>B.Tech Information Technology Student</p>
-        <p>
-            Welcome to my personal portfolio. I am an enthusiastic technology student
-            who enjoys learning, building, and exploring modern digital solutions.
-        </p>
-
-        <nav aria-label="Main navigation">
-            <p><strong>Aparna S.</strong></p>
-            <ul>
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Aparna S. portfolio home">
+                <span class="brand-mark" aria-hidden="true">✦</span>
+                <span>Aparna S.</span>
+            </a>
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Me</a></li>
                 <li><a href="#education">Education</a></li>
@@ -31,169 +27,188 @@
             </ul>
         </nav>
 
-        <!-- Embedded placeholder keeps the portfolio to one HTML file -->
-        <figure>
-            <img
-                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' fill='%23FFF8E7'/%3E%3Ccircle cx='120' cy='92' r='48' fill='%232F5D50'/%3E%3Cpath d='M42 220c10-54 38-82 78-82s68 28 78 82' fill='%232F5D50'/%3E%3C/svg%3E"
-                alt="Profile photo placeholder for Aparna S."
-                width="240"
-                height="240">
-            <figcaption>Profile photo placeholder</figcaption>
-        </figure>
+        <div class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Botanical Technology Portfolio</p>
+                <h1>Hello, I'm Aparna S.</h1>
+                <p class="hero-subtitle">B.Tech Information Technology Student</p>
+                <p class="hero-intro">
+                    Welcome to my personal portfolio. I am an enthusiastic technology student
+                    who enjoys learning, building, and exploring modern digital solutions.
+                </p>
+                <a class="button button-light" href="#about">Explore More</a>
+            </div>
+
+            <figure class="hero-profile">
+                <img
+                    src="images/profile.jpg"
+                    alt="Profile photo placeholder for Aparna S."
+                    width="420"
+                    height="520">
+                <figcaption>Profile photo placeholder</figcaption>
+            </figure>
+            <span class="botanical botanical-one" aria-hidden="true">❧</span>
+            <span class="botanical botanical-two" aria-hidden="true">❧</span>
+        </div>
     </header>
 
     <main>
-        <!-- Professional introduction and career objective -->
-        <section id="about" aria-labelledby="about-heading">
-            <h2 id="about-heading">About Me</h2>
-            <article>
-                <h3>My Background</h3>
-                <p>
-                    My name is Aparna S., and I am a B.Tech Information Technology student
-                    at NGCE College with a strong interest in programming, technology,
-                    web development, and digital marketing. I enjoy understanding how
-                    technology can solve everyday problems and create useful experiences.
-                </p>
-                <p>
-                    I am continuously developing my technical knowledge, communication skills,
-                    and creative thinking. My goal is to learn through practical projects and
-                    become a capable, responsible technology professional.
-                </p>
-            </article>
+        <!-- About Me and Education side-by-side panel -->
+        <section class="section about-education-section" aria-label="About Me and Education">
+            <div class="about-education-grid">
+                <article id="about" class="content-card about-card" aria-labelledby="about-heading">
+                    <p class="section-kicker">My Story</p>
+                    <h2 id="about-heading">About Me</h2>
+                    <div class="card-icon" aria-hidden="true">✦</div>
+                    <h3>My Background</h3>
+                    <p>
+                        My name is Aparna S., and I am a B.Tech Information Technology student
+                        at NGCE College with a strong interest in programming, technology,
+                        web development, and digital marketing. I enjoy understanding how
+                        technology can solve everyday problems and create useful experiences.
+                    </p>
+                    <p>
+                        I am continuously developing my technical knowledge, communication skills,
+                        and creative thinking. My goal is to learn through practical projects and
+                        become a capable, responsible technology professional.
+                    </p>
+                    <h3>Career Objective</h3>
+                    <p>
+                        To begin my career in a growth-oriented technology environment where I can
+                        apply my programming knowledge, expand my full stack development skills,
+                        and contribute to innovative and meaningful digital solutions.
+                    </p>
+                </article>
 
-            <article>
-                <h3>Career Objective</h3>
-                <p>
-                    To begin my career in a growth-oriented technology environment where I can
-                    apply my programming knowledge, expand my full stack development skills,
-                    and contribute to innovative and meaningful digital solutions.
-                </p>
-            </article>
-        </section>
-
-        <!-- Education details -->
-        <section id="education" aria-labelledby="education-heading">
-            <h2 id="education-heading">Education</h2>
-            <table>
-                <caption>Current education information</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Detail</th>
-                        <th scope="col">Information</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Degree</th>
-                        <td>B.Tech – Bachelor of Technology</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Department</th>
-                        <td>Information Technology</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">College</th>
-                        <td>NGCE College</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Academic Status</th>
-                        <td>Second Year Student</td>
-                    </tr>
-                </tbody>
-            </table>
+                <section id="education" class="content-card education-card" aria-labelledby="education-heading">
+                    <p class="section-kicker">Academic Journey</p>
+                    <h2 id="education-heading">Education</h2>
+                    <div class="card-icon" aria-hidden="true">🎓</div>
+                    <table>
+                        <caption>Current education information</caption>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Degree</th>
+                                <td>B.Tech – Bachelor of Technology</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Department</th>
+                                <td>Information Technology</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">College</th>
+                                <td>NGCE College</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Academic Status</th>
+                                <td>Second Year Student</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
         </section>
 
         <!-- Technical skills list -->
-        <section id="skills" aria-labelledby="skills-heading">
-            <h2 id="skills-heading">Technical Skills</h2>
-            <ul>
-                <li>C Programming</li>
-                <li>C++</li>
-                <li>Java</li>
-                <li>SQL</li>
-                <li>MS Word</li>
-                <li>MS PowerPoint</li>
+        <section id="skills" class="section" aria-labelledby="skills-heading">
+            <div class="section-heading">
+                <p class="section-kicker">Core Toolkit</p>
+                <h2 id="skills-heading">Technical Skills</h2>
+                <p>Essential programming and productivity skills developed through my academic journey.</p>
+            </div>
+            <ul class="skills-grid">
+                <li class="skill-card"><span aria-hidden="true">C</span><strong>C Programming</strong></li>
+                <li class="skill-card"><span aria-hidden="true">C++</span><strong>C++</strong></li>
+                <li class="skill-card"><span aria-hidden="true">☕</span><strong>Java</strong></li>
+                <li class="skill-card"><span aria-hidden="true">⌘</span><strong>SQL</strong></li>
+                <li class="skill-card"><span aria-hidden="true">W</span><strong>MS Word</strong></li>
+                <li class="skill-card"><span aria-hidden="true">P</span><strong>MS PowerPoint</strong></li>
             </ul>
         </section>
 
         <!-- Career and technology areas of interest -->
-        <section id="interests" aria-labelledby="interests-heading">
-            <h2 id="interests-heading">Areas of Interest</h2>
-            <ul>
-                <li>Full Stack Development</li>
-                <li>Digital Marketing</li>
-                <li>Cloud Computing</li>
-                <li>AWS &amp; DevOps</li>
+        <section id="interests" class="section interests-section" aria-labelledby="interests-heading">
+            <div class="section-heading">
+                <p class="section-kicker">What Inspires Me</p>
+                <h2 id="interests-heading">Areas of Interest</h2>
+                <p>Technology fields I am eager to explore, practise, and grow within.</p>
+            </div>
+            <ul class="interests-grid">
+                <li class="interest-card"><span aria-hidden="true">⌘</span><h3>Full Stack Development</h3><p>Building complete, thoughtful digital experiences.</p></li>
+                <li class="interest-card"><span aria-hidden="true">◉</span><h3>Digital Marketing</h3><p>Connecting useful ideas with the right audience.</p></li>
+                <li class="interest-card"><span aria-hidden="true">☁</span><h3>Cloud Computing</h3><p>Learning scalable and modern infrastructure concepts.</p></li>
+                <li class="interest-card"><span aria-hidden="true">⚙</span><h3>AWS &amp; DevOps</h3><p>Exploring automation, deployment, and cloud services.</p></li>
             </ul>
         </section>
 
         <!-- Three project showcase entries -->
-        <section id="projects" aria-labelledby="projects-heading">
-            <h2 id="projects-heading">Projects</h2>
-            <p>
-                The following project cards are ready to be customized with your completed
-                academic or personal work.
-            </p>
+        <section id="projects" class="section" aria-labelledby="projects-heading">
+            <div class="section-heading">
+                <p class="section-kicker">Selected Work</p>
+                <h2 id="projects-heading">Projects</h2>
+                <p>Conceptual academic and personal projects ready to be customized with completed work.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='420' viewBox='0 0 720 420'%3E%3Crect width='720' height='420' fill='%23DCE8D2'/%3E%3Crect x='72' y='65' width='576' height='290' rx='24' fill='%23FFFFFF'/%3E%3Crect x='110' y='110' width='220' height='18' rx='9' fill='%23123B2A'/%3E%3Crect x='110' y='155' width='420' height='12' rx='6' fill='%23A8B99A'/%3E%3Crect x='110' y='190' width='350' height='12' rx='6' fill='%23A8B99A'/%3E%3Crect x='110' y='258' width='130' height='46' rx='23' fill='%23829B65'/%3E%3C/svg%3E" alt="Abstract portfolio website project preview" width="720" height="420">
+                    <div class="project-content">
+                        <h3>Project One – Portfolio Website</h3>
+                        <p>A structured personal portfolio created with semantic HTML5 elements to present education, skills, interests, and contact details.</p>
+                        <a class="button button-green" href="#" aria-label="View Project One link placeholder">View Project</a>
+                    </div>
+                </article>
 
-            <article>
-                <h3>Project One – Portfolio Website</h3>
-                <p>
-                    A structured personal portfolio created with semantic HTML5 elements to
-                    present education, skills, interests, and contact details.
-                </p>
-                <p><a href="#" aria-label="View Project One link placeholder">View Project</a></p>
-            </article>
+                <article class="project-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='420' viewBox='0 0 720 420'%3E%3Crect width='720' height='420' fill='%23A8B99A'/%3E%3Crect x='68' y='62' width='584' height='296' rx='24' fill='%23FFFFFF'/%3E%3Crect x='105' y='105' width='150' height='210' rx='18' fill='%23DCE8D2'/%3E%3Crect x='290' y='112' width='300' height='34' rx='17' fill='%23123B2A'/%3E%3Crect x='290' y='170' width='260' height='18' rx='9' fill='%23A8B99A'/%3E%3Crect x='290' y='215' width='225' height='18' rx='9' fill='%23A8B99A'/%3E%3C/svg%3E" alt="Abstract student information system project preview" width="720" height="420">
+                    <div class="project-content">
+                        <h3>Project Two – Student Information System</h3>
+                        <p>A conceptual academic project for organizing student records, course details, and basic information in a clear and accessible format.</p>
+                        <a class="button button-green" href="#" aria-label="View Project Two link placeholder">View Project</a>
+                    </div>
+                </article>
 
-            <article>
-                <h3>Project Two – Student Information System</h3>
-                <p>
-                    A conceptual academic project for organizing student records, course
-                    details, and basic information in a clear and accessible format.
-                </p>
-                <p><a href="#" aria-label="View Project Two link placeholder">View Project</a></p>
-            </article>
-
-            <article>
-                <h3>Project Three – Digital Marketing Campaign</h3>
-                <p>
-                    A sample campaign concept focused on audience research, content planning,
-                    and digital communication for a student or community initiative.
-                </p>
-                <p><a href="#" aria-label="View Project Three link placeholder">View Project</a></p>
-            </article>
+                <article class="project-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='420' viewBox='0 0 720 420'%3E%3Crect width='720' height='420' fill='%23F8F7EF'/%3E%3Ccircle cx='132' cy='96' r='56' fill='%23829B65'/%3E%3Ccircle cx='588' cy='324' r='76' fill='%23DCE8D2'/%3E%3Crect x='72' y='205' width='576' height='148' rx='24' fill='%23123B2A'/%3E%3Crect x='112' y='244' width='260' height='18' rx='9' fill='%23FFFFFF'/%3E%3Crect x='112' y='285' width='185' height='12' rx='6' fill='%23A8B99A'/%3E%3Crect x='498' y='248' width='110' height='58' rx='29' fill='%23829B65'/%3E%3C/svg%3E" alt="Abstract digital marketing campaign project preview" width="720" height="420">
+                    <div class="project-content">
+                        <h3>Project Three – Digital Marketing Campaign</h3>
+                        <p>A sample campaign concept focused on audience research, content planning, and digital communication for a student or community initiative.</p>
+                        <a class="button button-green" href="#" aria-label="View Project Three link placeholder">View Project</a>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <!-- Contact details -->
-        <section id="contact" aria-labelledby="contact-heading">
-            <h2 id="contact-heading">Contact</h2>
-            <p>
-                Aparna S. would be happy to connect with you for learning opportunities,
-                academic collaboration, or technology projects.
-            </p>
-
-            <address>
-                <ul>
-                    <li>
-                        Email:
-                        <a href="mailto:aparna.email@example.com">aparna.email@example.com</a>
-                    </li>
-                    <li>
-                        GitHub:
-                        <a href="#" aria-label="Aparna S. GitHub profile placeholder">GitHub Profile</a>
-                    </li>
-                    <li>
-                        LinkedIn:
-                        <a href="#" aria-label="Aparna S. LinkedIn profile placeholder">LinkedIn Profile</a>
-                    </li>
-                </ul>
-            </address>
+        <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+            <div class="contact-content">
+                <p class="section-kicker">Let's Connect</p>
+                <h2 id="contact-heading">Contact Aparna S.</h2>
+                <p>
+                    I would be happy to connect with you for learning opportunities,
+                    academic collaboration, or technology projects.
+                </p>
+                <address>
+                    <ul class="contact-links">
+                        <li><span aria-hidden="true">✉</span><a href="mailto:aparna.email@example.com">aparna.email@example.com</a></li>
+                        <li>
+                            <span aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" role="img" aria-label="GitHub">
+                                    <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.753-1.333-1.753-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                                </svg>
+                            </span>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="Aparna S. GitHub profile placeholder">GitHub Profile</a>
+                        </li>
+                        <li><span aria-hidden="true">in</span><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Aparna S. LinkedIn profile placeholder">LinkedIn Profile</a></li>
+                    </ul>
+                </address>
+            </div>
         </section>
     </main>
 
     <!-- Footer with copyright and professional closing message -->
     <footer>
-        <p>&copy; 2026 Aparna S. All rights reserved.</p>
-        <p>Thank you for visiting. Let us learn, create, and grow through technology.</p>
+        <p>&copy; 2026 Aparna S. All Rights Reserved.</p>
+        <p>Dream &#8226; Learn &#8226; Grow</p>
     </footer>
 </body>
 </html>
