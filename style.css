@@ -1,5 +1,6 @@
 :root {
     --forest: #123B2A;
+    --deep-green: #0B2419;
     --dark-green: #193B2B;
     --sage: #A8B99A;
     --light-green: #DCE8D2;
@@ -148,7 +149,7 @@ h3 {
     padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 8vw, 8rem);
     background:
         radial-gradient(circle at 85% 15%, rgba(220, 232, 210, 0.16), transparent 28%),
-        linear-gradient(135deg, var(--forest), #0D3021 70%, #0A261B);
+        linear-gradient(135deg, var(--forest), var(--deep-green) 70%, #081E15);
     color: var(--white);
 }
 
@@ -551,7 +552,7 @@ td {
     padding: clamp(4.5rem, 8vw, 7.5rem) clamp(1.25rem, 5vw, 3.5rem);
     background:
         radial-gradient(circle at 85% 20%, rgba(220, 232, 210, 0.15), transparent 28%),
-        linear-gradient(135deg, var(--forest), #0D3021);
+        linear-gradient(135deg, var(--forest), var(--deep-green));
     color: var(--white);
 }
 
@@ -625,7 +626,7 @@ footer {
     justify-content: space-between;
     gap: 1.5rem;
     padding: 1.6rem clamp(1.25rem, 5vw, 5rem);
-    background: #0A261B;
+    background: var(--deep-green);
     color: rgba(255, 255, 255, 0.78);
     font-family: Arial, Helvetica, sans-serif;
     font-size: 0.9rem;
